@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="10" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.mycompany.boletimescolar.controller.AlunoDisciplinasController">
+
+    <Button fx:id="btnDummy" visible="false" managed="false"/>
+
+    <Label text="Minhas Disciplinas" style="-fx-font-size: 20;" />
+
+    <TableView fx:id="tabela">
+        <columns>
+            <TableColumn fx:id="colNome" text="Disciplina" prefWidth="300"/>
+        </columns>
+    </TableView>
+
+    <Button text="Voltar" onAction="#voltar"/>
+
+</VBox>

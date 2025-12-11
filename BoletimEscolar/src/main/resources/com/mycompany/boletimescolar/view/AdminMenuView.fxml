@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.mycompany.boletimescolar.controller.AdminMenuController"
+      spacing="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Menu Administrador"/>
+
+    <Button fx:id="btnUsuarios" text="Gerenciar Usuários" onAction="#abrirUsuarios"/>
+    <Button fx:id="btnAlunos" text="Gerenciar Alunos" onAction="#abrirAlunos"/>
+    <Button fx:id="btnProfessores" text="Gerenciar Professores" onAction="#abrirProfessores"/>
+    <Button fx:id="btnDisciplinas" text="Gerenciar Disciplinas" onAction="#abrirDisciplinas"/>
+    <Button fx:id="btnTurmas" text="Gerenciar Turmas" onAction="#abrirTurmas"/>
+    <Button fx:id="btnBoletim" text="Gerenciar Boletins" onAction="#abrirBoletim"/>
+
+    <Button fx:id="btnSair" text="Sair" onAction="#sair"/>
+</VBox>

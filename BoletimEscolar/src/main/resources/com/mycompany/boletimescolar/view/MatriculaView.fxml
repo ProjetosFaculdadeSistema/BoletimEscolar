@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" alignment="CENTER" prefWidth="600" prefHeight="420"
+      xmlns="http://javafx.com/javafx" 
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.mycompany.boletimescolar.controller.MatriculaController">
+
+    <Label text="Matrículas"/>
+
+    <HBox spacing="8">
+        <TextField fx:id="txtAlunoId" promptText="ID Aluno"/>
+        <TextField fx:id="txtTurmaId" promptText="ID Turma"/>
+        <Button text="Salvar" onAction="#salvar"/>
+    </HBox>
+
+    <TableView fx:id="tabela">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colAluno" text="Aluno" prefWidth="200"/>
+            <TableColumn fx:id="colTurma" text="Turma" prefWidth="200"/>
+        </columns>
+    </TableView>
+
+    <Button text="Voltar" onAction="#voltar"/>
+</VBox>

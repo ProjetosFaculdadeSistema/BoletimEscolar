@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="12"
+      prefWidth="520" prefHeight="420"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.mycompany.boletimescolar.controller.BoletimController">
+
+    <Label text="Gerar Boletim do Aluno" style="-fx-font-size: 18;" />
+
+    <HBox spacing="8" alignment="CENTER">
+        <Label text="ID do Aluno:"/>
+        <TextField fx:id="txtAlunoId" promptText="Ex: 1" />
+        <Button text="Gerar" onAction="#gerar"/>
+    </HBox>
+
+    <TableView fx:id="tabela" prefHeight="300">
+        <columns>
+            <TableColumn fx:id="colDisciplina" text="Disciplina" prefWidth="260"/>
+            <TableColumn fx:id="colNota" text="Média" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <Button text="Voltar" onAction="#voltar"/>
+</VBox>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox alignment="CENTER" spacing="12"
+      prefWidth="500" prefHeight="420"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.mycompany.boletimescolar.controller.NotaController">
+
+    <Label text="Lançar Notas" style="-fx-font-size: 18;" />
+
+    <HBox spacing="8">
+        <Label text="Aluno ID:"/>
+        <TextField fx:id="txtAlunoId" promptText="Ex: 1"/>
+    </HBox>
+
+    <HBox spacing="8">
+        <Label text="Disciplina ID:"/>
+        <TextField fx:id="txtDisciplinaId" promptText="Ex: 3"/>
+    </HBox>
+
+    <HBox spacing="8">
+        <Label text="Qual nota?"/>
+        <ComboBox fx:id="comboNota"/>
+    </HBox>
+
+    <HBox spacing="8">
+        <Label text="Valor:"/>
+        <TextField fx:id="txtValor" promptText="Ex: 7.5"/>
+    </HBox>
+
+    <Button text="Salvar" onAction="#salvar"/>
+    <Button text="Voltar" onAction="#voltar"/>
+
+</VBox>
